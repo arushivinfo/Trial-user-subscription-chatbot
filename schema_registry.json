@@ -1,0 +1,29 @@
+{
+  "options_max": 20,
+  "collections": {
+    "master_user_subscription": {
+      "description": "",
+      "fields": [
+        {
+          "name": "user_id",
+          "type": "int",
+          "operations": [
+            "range",
+            "sort"
+          ],
+          "description": "Unique identifier for the user",
+          "options": []
+        }
+      ]
+    }
+  },
+  "core_rules": {
+    "mode": "auto",
+    "custom_text": ""
+  },
+  "user_match_context": "",
+  "connection": {
+    "mongo_uri": "ec2-35-154-176-120.ap-south-1.compute.amazonaws.com:27017",
+    "mongo_db": "sports_feed_stg"
+  }
+}
